@@ -1,0 +1,24 @@
+[33md0a71f5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{0}: reset: moving to origin/main
+[33m7634e1d[m HEAD@{1}: commit: v7
+[33m2cb345b[m HEAD@{2}: commit: Remove large model files and ignore .pt files
+[33m329f96c[m HEAD@{3}: commit: v7
+[33m5c1378a[m HEAD@{4}: commit: v7
+[33m650b2d6[m HEAD@{5}: commit: Track model files with LFS
+[33m649c10d[m HEAD@{6}: commit: v6
+[33mb974efe[m HEAD@{7}: checkout: moving from main to main
+[33mb974efe[m HEAD@{8}: commit: v5
+[33md0a71f5[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{9}: commit: v4
+[33mec69b48[m HEAD@{10}: commit: v1
+[33md3f5768[m HEAD@{11}: commit: v1
+[33ma6889de[m HEAD@{12}: commit: v1
+[33m29f42e7[m HEAD@{13}: commit: v1
+[33mf89eaf1[m HEAD@{14}: commit: v1
+[33meec6bc3[m HEAD@{15}: commit: v2
+[33m56d8437[m HEAD@{16}: commit: v1
+[33m20ba7f6[m HEAD@{17}: commit: v1
+[33m9ce4325[m HEAD@{18}: Branch: renamed refs/heads/main to refs/heads/main
+[33m9ce4325[m HEAD@{20}: Branch: renamed refs/heads/main to refs/heads/main
+[33m9ce4325[m HEAD@{22}: Branch: renamed refs/heads/main to refs/heads/main
+[33m9ce4325[m HEAD@{24}: Branch: renamed refs/heads/master to refs/heads/main
+[33m9ce4325[m HEAD@{26}: commit: Initial commit
+[33ma4e0fc6[m HEAD@{27}: commit (initial): Initialize project using Create React App

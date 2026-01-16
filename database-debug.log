@@ -1,0 +1,3 @@
+04:22:17.451 [NamespaceSystem-akka.actor.default-dispatcher-4] INFO akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+04:22:17.645 [main] INFO com.firebase.server.forge.App$ - Listening at 127.0.0.1:9000
+04:22:46.333 [NamespaceSystem-akka.actor.default-dispatcher-6] INFO com.firebase.core.namespace.NamespaceActor - fall-detection-web successfully activated FBKV (SurveyIdle(0)) wait: 481ms, init: 0ms
